@@ -63,13 +63,7 @@ app.post('/login', (req, res) => {
     });
 });
 
-// Puerto dinámico y host 0.0.0.0 requeridos por Railway
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Servidor corriendo en el puerto ${PORT}`);
-});
-// Puerto dinámico obligatorio para Railway
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-    console.log(`Servidor corriendo en el puerto ${PORT}`);
+  console.log(`Servidor corriendo en el puerto ${PORT}`);
 });
